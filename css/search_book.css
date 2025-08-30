@@ -15,7 +15,8 @@
 	position: absolute;
 	top: 0;
 	left: 0;
-	padding: 12px 20px;
+	font-size: 14px;
+	padding: 12px 10px;
 	line-height: 22px;
 	color: #18B4FE;
 }
@@ -35,7 +36,7 @@
 	position: absolute;
 	top: 0;
 	right: 0;
-	padding: 0 20px;
+	padding: 0 10px;
 	color: #18B4FE;
 }
 /*热门搜索*/
@@ -145,8 +146,8 @@
 	}
     .book-item {
 		display:inline-block;
-		margin:6px 15px;
-        width: 99px;
+		margin:6px 12px;
+        width: 84px;
     }
     .book-cover {
         position: relative;
@@ -253,7 +254,7 @@
 		border-radius: 10px;
 		color: #006990;
 		cursor:pointer;
-        width: 90%;
+        width: 100%;
         overflow: hidden;
         text-overflow: ellipsis;
         -webkit-box-orient: vertical;
