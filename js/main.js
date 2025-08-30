@@ -159,7 +159,7 @@ window.onload = function() {
 					break;
 				}
 			})
-		txt='<a href="https://daxuanguji.github.io/"><div style="text-decoration:underline;color:#00f;width:100%;height:44px;line-height:44px;text-align:center;">大玄古籍制作工具 >> 生成自己的独特专属古籍</div></a>'+txt;
+		txt='<a href="https://daxuanguji.github.io/"><div style="text-decoration:underline;color:#00f;width:100%;height:44px;line-height:44px;text-align:center;">大玄古籍制作工具<br>生成自己的独特专属古籍</div></a>'+txt;
 
         bkdiv.innerHTML=txt.replace(/\n(.)/g,function (a,b){
 			b=b=="<"?b:"&emsp;"+b;
